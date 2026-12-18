@@ -2,10 +2,10 @@
 
 A sound-controlled Christmas game for a whole room: everyone flies the Star of Bethlehem with their voices. Louder lifts the star, softer lowers it, and the aim is to pass the barriers and reach the stable.
 
-**Play:** open the web address of this site in Chrome on a laptop and choose a version.
+**Play:** open the web address of this site in Chrome on a laptop and press the play button.
 
 - `voice-flight-silent-night.html` - with "Silent Night": the words on screen like karaoke, the game's own music, three levels (8 gaps, 16 gaps, hard with moving gaps and two tunnels), silent karaoke (M), echo cancel (E), sound recording (R).
-- `voice-flight.html` - the game without the song.
+- `voice-flight.html` - an earlier version without the song (not linked from the start page).
 - `silent-night-words.txt` - the words shown in the Silent Night version. Replace the rows with the words your church sings: one sung line per row, 6 rows per verse.
 - `HOW-TO-RUN.md` - how to run it on the day, every key, and what to do if something goes wrong.
 

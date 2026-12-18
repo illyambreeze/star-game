@@ -1,4 +1,4 @@
-# The Road to Bethlehem · Дорога до Вифлеєму
+# The Road to Bethlehem
 
 A sound-controlled Christmas game for a whole room: everyone flies the Star of Bethlehem with their voices. Louder lifts the star, softer lowers it, and the aim is to pass the barriers and reach the stable.
 

@@ -56,16 +56,16 @@ EN: "The whole church steers the star with our voices: louder and it rises, quie
 
 ---
 
-# Side version: with "Silent Night" (Тиха ніч)
+# Side version: with "Silent Night"
 
-A separate file: `voice-flight-silent-night.html`. **The same game with barriers, but the church sings "Silent Night" while it flies:** the words are on screen like karaoke and the game can play the music itself. Louder singing lifts the star, softer singing lowers it, and the only danger is hitting a barrier. The file above (`voice-flight.html`) is unchanged.
+A separate file: `voice-flight-silent-night.html`. **Everything on screen is in English** (since 18 Dec); the one exception is the call and response at the stable: «Христос народився!» - «Славімо Його!». **The same game with barriers, but the church sings "Silent Night" while it flies:** the words are on screen like karaoke and the game can play the music itself. Louder singing lifts the star, softer singing lowers it, and the only danger is hitting a barrier. The file above (`voice-flight.html`) is unchanged.
 
 ## How it goes
 
-1. **Title screen, Enter.** The first time, the same 9-second warm-up as the main game ("Shhh…", then "Now as loud as you can!").
-2. **Intro, 8 seconds, nobody sings.** The game plays the music and listens to it through the mic, so that the music alone never moves the star. The star waits at the bottom. The screen says «Вступ: слухаємо, ще не співаємо».
+1. **Title screen, Enter.** The first time, a 9-second warm-up: "Let's listen to the silence", then 'Now sing "AAAAA" loudly!'.
+2. **Intro, 8 seconds, nobody sings.** The game plays the music and listens to it through the mic, so that the music alone never moves the star. The star waits at the bottom. The screen says "Intro: listen, do not sing yet".
 3. **3, 2, 1, sing and fly.** The words fill with gold in time with the song (Ukrainian on top, English below, the next line underneath) and the barriers come. 16 gaps by default, about one verse; **G** switches 8 / 16 / 32. The gaps are varied on purpose: some right at the bottom (a hush), some right at the top (as loud as you can), staircases up and down, and jumps from the bottom to the top. There are no pop-up phrases during the flight in this version: the top of the screen belongs to the words.
-4. **Crash:** the music stops, "Ой! Волхви чекають". **Enter** starts again from the first line, with a short 3-2-1 this time.
+4. **Crash:** the music stops, "Oops! The wise men got lost". **Enter** starts again from the first line, with a short 3-2-1 this time.
 5. **Past the last gap:** the stable and the finale, as in the main game.
 
 **The host's sentence:**
@@ -81,7 +81,7 @@ EN: "We sing Silent Night and steer the star with our voices: louder is higher, 
 
 ## Words on screen
 
-**Load them before the event.** Press **O** and paste the words your church sings: Ukrainian in the top box, English in the second, one sung line per row, 6 rows per verse (verse numbers at the start of a row are dropped). Or drag a plain .txt file onto the game window (rows in Cyrillic go to Ukrainian, rows in Latin letters to English), or use the button "Load words from a .txt file". They are saved on that laptop in that browser. Until then the title screen says «Слова пісні ще не додано», and the flight shows a row of tune dots that light note by note. If the flight is longer than the words, the words start again from the first verse.
+**Load them before the event.** Press **O** and paste the words your church sings: Ukrainian in the top box, English in the second, one sung line per row, 6 rows per verse (verse numbers at the start of a row are dropped). Or drag a plain .txt file onto the game window (rows in Cyrillic go to Ukrainian, rows in Latin letters to English), or use the button "Load words from a .txt file". They are saved on that laptop in that browser. Until then the title screen says "song words not added yet", and the flight shows a row of tune dots that light note by note. If the flight is longer than the words, the words start again from the first verse.
 
 ## Extra keys
 
@@ -90,7 +90,7 @@ EN: "We sing Silent Night and steer the star with our voices: louder is higher, 
 | M | Music on / off (off = silent karaoke). Between flights only. |
 | E | Echo cancel on / off |
 | G | Level: 8 gaps (short) / 16 gaps (about one verse) / hard. The hard level is 18 barriers, a little over a minute: 16 gaps of which every second one slides slowly up and down, plus two tunnels. The first tunnel is a row of three buildings under a wide cloud: hold one steady, fairly loud level for about 2.5 seconds. The second is the hush zone: a low passage under a big cloud, where the room has to go quiet for about 2.5 seconds. Every failed flight makes the next one a little easier, and on the hard level the gaps also move less. |
-| R | Record the sound: R starts, R again stops and saves. The file (`ekklesia-singing-date-time.m4a`) lands in the Downloads folder. A red «Запис · Rec» mark with a timer shows bottom right while it records. It records what the mic hears, at any moment of the game; 15 minutes at most per file. Tell the room before you record. |
+| R | Record the sound: R starts, R again stops and saves. The file (`ekklesia-singing-date-time.m4a`) lands in the Downloads folder. A red "Rec" mark with a timer shows bottom right while it records. It records what the mic hears, at any moment of the game; 15 minutes at most per file. Tell the room before you record. |
 | Shift + W | Straight to the stable (no record) |
 | ] or + / [ or - | More / less sensitive |
 | Esc | Back to the title screen (stops the music; the next start plays the full intro again) |
@@ -101,6 +101,6 @@ EN: "We sing Silent Night and steer the star with our voices: louder is higher, 
 - **A recording was running when the page was reloaded or closed:** that file is lost. Press R to stop and save before you reload.
 - **The star does not rise when people sing, with the music on:** the music is as loud as the voices at the mic. Turn the speakers down, or press **E**, or press **M** for silent karaoke.
 - **The star moves during the intro:** it should not. Press Esc and start again; if it repeats, tell Claude.
-- **Bottom-right corner says "Звук завис / Audio stuck":** Chrome's sound has frozen. Check System Settings > Sound > Output, then reload the page (Cmd+R). If it stays, quit Chrome completely (Cmd+Q) and open it again.
+- **Bottom-right corner says "Audio stuck":** Chrome's sound has frozen. Check System Settings > Sound > Output, then reload the page (Cmd+R). If it stays, quit Chrome completely (Cmd+Q) and open it again.
 - **The words light up a little early or late on one word:** the game guesses where each syllable falls from the tune. Lines always change on time; one word inside a line can be off by a beat.
 - **Operator panel (O) says a words row count is not 6 per verse:** one sung line per row. Split or join rows until each verse has exactly 6.
